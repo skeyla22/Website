@@ -1,0 +1,58 @@
+body {
+    background-color:floralwhite;
+
+}
+p
+{
+    font-size: 80px;
+    text-align: center;
+    color:rgb(165, 115, 49);
+}
+table,th td{
+    font-size: 20px;
+    color :turquoise;
+    border-spacing:90px;
+    border:3px,solid rgb(165, 115, 49);
+    border-style:solid;
+    border-collapse:collapse;
+    margin-left: auto;
+    margin-right: auto;
+    
+
+  }
+h1{
+    text-align:left;
+    font-size: xx-large;
+    color:rgb(165, 115, 49) ;
+}
+h2{
+    text-align: center;
+    font-size: xx-large;
+    color: rgb(165, 115, 49);
+}
+ul{
+    text-align: center;
+    font-size: x-large;
+    color: turquoise;
+}
+p1{
+    text-align: center;
+    font-size: x-large;
+    color: turquoise;
+}
+h3{
+    text-align: center;
+    font-size: xx-large;
+    color: rgb(165, 115, 49);
+}
+A{
+    text-align: center;
+    font-size: x-large;
+    color: turquoise;
+}
+#SHOPLINK
+{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
